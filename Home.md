@@ -1,12 +1,13 @@
-Пж не палите челикам не связанным с администрацией и тем более собирающимся идти на сервер как игроки (показывать кусочки можна)
-*пх - плейсхолдер, пустая страница
+# Основная внутренняя лор вики для проекта нумбра!
+Пж не палите челикам не связанным с администрацией и тем более собирающимся идти на сервер как игроки (показывать кусочки можна)  
+*пх - плейсхолдер, пустая страница  
 
-[КАНАВА, ДУМА и крылья](https://github.com/Gibus42/P-Numbra/wiki/%D0%9B%D0%B0%D0%B1%D1%8B) (по большей части заполнено)
-[КАИН](https://github.com/Gibus42/P-Numbra/wiki/%D0%9A%D0%90%D0%98%D0%9D) (*пх)
-[ЦИНИК](https://github.com/Gibus42/P-Numbra/wiki/%D0%A6%D0%98%D0%9D%D0%98%D0%9A) (чучут есть)
-[ГРИБОК](https://github.com/Gibus42/P-Numbra/wiki/%D0%93%D0%A0%D0%98%D0%91%D0%9E%D0%9A) (*пх)
-[ОКО](https://github.com/Gibus42/P-Numbra/wiki/%D0%9E%D0%9A%D0%9E) (*пх)
-[Город](https://github.com/Gibus42/P-Numbra/wiki/%D0%93%D0%BE%D1%80%D0%BE%D0%B4) (50%)
-[Лес](https://github.com/Gibus42/P-Numbra/wiki/%D0%9B%D0%B5%D1%81) (*пх)
-[СУБАУ](https://github.com/Gibus42/P-Numbra/wiki/%D0%A1%D0%A3%D0%91%D0%90%D0%A3) (*пх)
-[Персонажи](https://github.com/Gibus42/P-Numbra/wiki/%D0%9F%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B8) (по большей части всё)
+1. [КАНАВА, ДУМА и крылья](https://github.com/Gibus42/P-Numbra/wiki/Лабы) (по большей части заполнено)
+   1. [КАИН](https://github.com/Gibus42/P-Numbra/wiki/КАИН) (*пх)
+   2. [ЦИНИК](https://github.com/Gibus42/P-Numbra/wiki/ЦИНИК) (чучут есть)
+   3. [ГРИБОК](https://github.com/Gibus42/P-Numbra/wiki/ГРИБОК) (*пх)
+   4. [ОКО](https://github.com/Gibus42/P-Numbra/wiki/ОКО) (*пх)
+2. [Город](https://github.com/Gibus42/P-Numbra/wiki/Город) (50%)
+3. [Лес](https://github.com/Gibus42/P-Numbra/wiki/Лес) (*пх)
+4. [СУБАУ](https://github.com/Gibus42/P-Numbra/wiki/СУБАУ) (*пх)
+5. [Персонажи](https://github.com/Gibus42/P-Numbra/wiki/Персонажи) (по большей части всё)
